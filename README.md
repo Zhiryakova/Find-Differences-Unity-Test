@@ -10,4 +10,4 @@
 
 ### Особенности:
 * Уровень полностью функционален: есть счетчик отличий, таймер и смена состояний
-https://github.com/user-attachments/assets/b36abf69-dc68-4571-b2c2-3438282cd0c8
+* Preview gameplay: https://github.com/user-attachments/assets/b36abf69-dc68-4571-b2c2-3438282cd0c8
